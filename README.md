@@ -1,7 +1,6 @@
 > [!NOTE]
 > This repository is a **public showcase** of NearbyCarts for portfolio and technical evaluation.
 
-nearbycarts.in
 >
 > The **production codebase is maintained in a private repository**. This repository contains the product overview, system architecture, engineering decisions and representative code samples without exposing proprietary business logic.
 
@@ -34,7 +33,7 @@ nearbycarts.in
 
 ## 📍 What is NearbyCarts?
 
-**NearbyCarts** is a location-aware hyperlocal marketplace that connects nearby buyers with local sellers, enabling instant product discovery based on real-time location — not city-wide or nationwide search.
+**nearbycarts.in** is a location-aware hyperlocal marketplace that connects nearby buyers with local sellers, enabling instant product discovery based on real-time location — not city-wide or nationwide search.
 
 > Think **Google Maps + OLX + Marketplace**, built for local communities.
 
